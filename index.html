@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto X-Men</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&family=Poppins:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="container">
+    <img class="logo" src="./src/assets/logo.svg" alt="Logo x-men" />
+  </header>
+
+  <main class="selecao-de-personagens">
+    <section class="personagens">
+      <h1 class="titulo">SELECIONE UM PERSONAGEM</h1>
+      <ul class="lista-de-personagens">
+        <li
+          class="personagem selecionado"
+          id="ciclope"
+          data-name="Ciclope"
+          data-description="Ele tem o poder de disparar rajadas ópticas por um acidente que aconteceu com ele quando criança, mas não consegue controlá-los."
+        >
+          <img src="./src/assets/card-ciclope.jpg" alt="Ciclope" />
+        </li>
+
+        <li
+          class="personagem"
+          id="jean-grey"
+          data-name="Jean Grey"
+          data-description="Uma das mais poderosas telepatas e telecinéticas, hospedeira da Força Fênix."
+        >
+          <img src="./src/assets/card-jean-grey.jpg" alt="Jean Grey" />
+        </li>
+
+        <li
+          class="personagem"
+          id="lince-negra"
+          data-name="Lince Negra"
+          data-description="Capaz de atravessar objetos sólidos, também conhecida como Kitty Pryde."
+        >
+          <img src="./src/assets/card-lince-negra.jpg" alt="Lince Negra" />
+        </li>
+
+        <li
+          class="personagem"
+          id="tempestade"
+          data-name="Tempestade"
+          data-description="Mutante capaz de controlar o clima, uma das líderes dos X-Men."
+        >
+          <img src="./src/assets/card-tempestade.jpg" alt="Tempestade" />
+        </li>
+
+        <li
+          class="personagem"
+          id="vampira"
+          data-name="Vampira"
+          data-description="Possui a habilidade de absorver os poderes, memórias e energia vital de qualquer pessoa com quem tenha contato físico."
+        >
+          <img src="./src/assets/card-vampira.jpg" alt="Vampira" />
+        </li>
+
+        <li
+          class="personagem"
+          id="wolverine"
+          data-name="Wolverine"
+          data-description="Mutante com fator de cura acelerado, sentidos aguçados e garras de adamantium."
+        >
+          <img src="./src/assets/card-wolverine.jpg" alt="Wolverine" />
+        </li>
+
+        <li
+          class="personagem"
+          id="noturno"
+          data-name="Noturno"
+          data-description="Ágil mutante de aparência demoníaca com a habilidade de se teletransportar."
+        >
+          <img src="./src/assets/card-noturno.jpg" alt="Noturno" />
+        </li>
+
+        <li
+          class="personagem"
+          id="magneto"
+          data-name="Magneto"
+          data-description="Um dos mutantes mais poderosos, capaz de controlar campos magnéticos e manipular metais."
+        >
+          <img src="./src/assets/card-magneto.jpg" alt="Magneto" />
+        </li>
+      </ul>
+    </section>
+
+    <section class="personagem-selecionado">
+      <img
+        class="personagem-grande"
+        src="./src/assets/card-ciclope.png"
+        alt="Personagem Selecionado"
+      />
+
+      <div class="informacoes-personagem">
+        <h2 class="nome-personagem" id="nome-personagem">Ciclope</h2>
+        <p class="descricao-personagem" id="descricao-personagem">
+          Ele tem o poder de disparar rajadas ópticas por um acidente que
+          aconteceu com ele quando criança, mas não consegue controlá-los.
+        </p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

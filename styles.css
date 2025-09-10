@@ -1,0 +1,159 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: "oxanium", sans-serif, cursive;
+    background-color: #000000;
+    color: #ffffff;
+    background-image: linear-gradient(rgba(0, 0, 0, 1.5), rgba(0, 0, 0, 0.7)), url(./src/assets/bg-desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    z-index: -1;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.selecao-de-personagens {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    min-height: calc(100vh - 152px);
+    justify-content: center;
+}
+
+.personagens {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 585px;
+    gap: 25px;
+}
+
+.titulo {
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    border-bottom: 2px solid #47f4ff;
+    text-align: center;
+    width: 100%;
+}
+
+.lista-de-personagens {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    justify-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-de-personagens .personagem {
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    transition: transform .2s, box-shadow .2s, outline-color .2s;
+}
+
+.lista-de-personagens .personagem img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.lista-de-personagens .personagem.selecionado {
+    outline: 3px solid #47f4ff;
+    box-shadow: 0 0 24px 6px #0271f7;
+}
+
+.personagem-selecionado {
+    text-align: center;
+    max-height: 530px;
+    background: transparent;
+}
+
+.personagem-grande {
+    width: 430px;
+    max-width: 90vw;
+    margin: 0 auto;
+}
+
+.personagem-grande img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.nome-personagem {
+    border-bottom: 2px solid #47f4ff;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.descricao-personagem {
+    margin-top: 20px;
+    text-align: center;
+    padding: 0 15px;
+    font-size: 16px;
+    line-height: 22px;
+    width: 483px;
+    max-width: 90vw;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 1120px) {
+    .selecao-de-personagens {
+        flex-direction: column-reverse;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .lista-de-personagens {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .personagem-grande {
+        width: 360px;
+    }
+
+    .descricao-personagem {
+        width: 100%;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .selecao-de-personagens {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .lista-de-personagens {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .personagem-grande {
+        width: 280px;
+    }
+
+    .descricao-personagem {
+        font-size: 14px;
+    }
+}
